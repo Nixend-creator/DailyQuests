@@ -104,4 +104,4 @@ weekly:
 
 ## Автор
 
-**n1xend** — [GitHub](https://github.com/n1xend)
+**n1xend** — [GitHub](https://github.com/Nixend-creator)
