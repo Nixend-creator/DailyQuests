@@ -34,7 +34,7 @@ jobs:
         run: ./gradlew shadowJar signJar --no-daemon -PpluginVersion=${{ steps.version.outputs.value }}
 
       - name: Generate CHANGELOG via git-cliff
-        uses: orhun/git-cliff-action@v3
+        uses: orhun/git-cliff-action@v4
         with:
           config: cliff.toml
           args: --latest --strip header
