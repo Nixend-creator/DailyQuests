@@ -93,9 +93,9 @@ dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
     // Gradle 9 requires explicit junit-platform-launcher on test runtime classpath
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:1.11.4")
-    testImplementation("org.mockito:mockito-core:5.15.2")
-    testImplementation("org.mockito:mockito-subclass:5.15.2")
-    testImplementation("org.mockito:mockito-junit-jupiter:5.15.2")
+    testImplementation("org.mockito:mockito-core:5.22.0")
+    testImplementation("org.mockito:mockito-subclass:5.22.0")
+    testImplementation("org.mockito:mockito-junit-jupiter:5.22.0")
     // MockBukkit 4.x for Paper 1.21 — note: groupId changed from
     // com.github.seeseemelk to org.mockbukkit.mockbukkit in v4
     testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v1.21:4.106.1")
