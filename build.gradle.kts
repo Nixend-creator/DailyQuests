@@ -68,7 +68,7 @@ dependencies {
 
     // ── Cache ─────────────────────────────────────────────────────────────────
     // Caffeine — high-throughput in-memory cache (W-TinyLFU eviction)
-    implementation("com.github.ben-manes.caffeine:caffeine:3.2.0")
+    implementation("com.github.ben-manes.caffeine:caffeine:3.2.3")
 
     // ── Cloud Commands 2.x ────────────────────────────────────────────────────
     // cloud-bukkit is a transitive dep of cloud-paper, but declared explicitly
