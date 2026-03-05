@@ -34,7 +34,7 @@ jobs:
 
       # [!] Только @0.20.0 — НЕ @master (zero-trust)
       - name: Trivy vulnerability scan
-        uses: aquasecurity/trivy-action@0.20.0
+        uses: aquasecurity/trivy-action@0.34.2
         with:
           scan-type: 'fs'
           scan-ref: '.'
