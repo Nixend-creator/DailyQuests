@@ -1,0 +1,740 @@
+# DailyQuests — quests.yml  (v1.1.0)
+# 60 ежедневных + 15 еженедельных квестов
+# Типы: KILL | MINE | PLACE | CRAFT | WALK
+# difficulty: EASY | MEDIUM | HARD
+
+daily:
+  # ── KILL EASY ───────────────────────────────────────────────────────────────
+  - id: kill_zombie_10
+    type: KILL
+    target: ZOMBIE
+    amount: 10
+    difficulty: EASY
+    rewards: { exp: 100, money: 15.0 }
+
+  - id: kill_zombie_30
+    type: KILL
+    target: ZOMBIE
+    amount: 30
+    difficulty: EASY
+    rewards: { exp: 250, money: 40.0 }
+
+  - id: kill_skeleton_10
+    type: KILL
+    target: SKELETON
+    amount: 10
+    difficulty: EASY
+    rewards: { exp: 100, money: 15.0 }
+
+  - id: kill_skeleton_25
+    type: KILL
+    target: SKELETON
+    amount: 25
+    difficulty: EASY
+    rewards: { exp: 220, money: 35.0 }
+
+  - id: kill_spider_15
+    type: KILL
+    target: SPIDER
+    amount: 15
+    difficulty: EASY
+    rewards: { exp: 120, money: 18.0 }
+
+  - id: kill_creeper_10
+    type: KILL
+    target: CREEPER
+    amount: 10
+    difficulty: EASY
+    rewards: { exp: 150, money: 25.0 }
+
+  - id: kill_drowned_15
+    type: KILL
+    target: DROWNED
+    amount: 15
+    difficulty: EASY
+    rewards: { exp: 130, money: 20.0 }
+
+  - id: kill_husk_15
+    type: KILL
+    target: HUSK
+    amount: 15
+    difficulty: EASY
+    rewards: { exp: 130, money: 20.0 }
+
+  - id: kill_stray_15
+    type: KILL
+    target: STRAY
+    amount: 15
+    difficulty: EASY
+    rewards: { exp: 130, money: 20.0 }
+
+  # ── KILL MEDIUM ─────────────────────────────────────────────────────────────
+  - id: kill_cave_spider_20
+    type: KILL
+    target: CAVE_SPIDER
+    amount: 20
+    difficulty: MEDIUM
+    rewards: { exp: 300, money: 60.0 }
+
+  - id: kill_witch_5
+    type: KILL
+    target: WITCH
+    amount: 5
+    difficulty: MEDIUM
+    rewards: { exp: 280, money: 55.0 }
+
+  - id: kill_blaze_10
+    type: KILL
+    target: BLAZE
+    amount: 10
+    difficulty: MEDIUM
+    rewards: { exp: 350, money: 70.0 }
+
+  - id: kill_enderman_10
+    type: KILL
+    target: ENDERMAN
+    amount: 10
+    difficulty: MEDIUM
+    rewards: { exp: 320, money: 65.0 }
+
+  - id: kill_pillager_10
+    type: KILL
+    target: PILLAGER
+    amount: 10
+    difficulty: MEDIUM
+    rewards: { exp: 300, money: 60.0 }
+
+  - id: kill_vindicator_5
+    type: KILL
+    target: VINDICATOR
+    amount: 5
+    difficulty: MEDIUM
+    rewards: { exp: 280, money: 55.0 }
+
+  - id: kill_phantom_8
+    type: KILL
+    target: PHANTOM
+    amount: 8
+    difficulty: MEDIUM
+    rewards: { exp: 310, money: 62.0 }
+
+  - id: kill_piglin_brute_5
+    type: KILL
+    target: PIGLIN_BRUTE
+    amount: 5
+    difficulty: MEDIUM
+    rewards: { exp: 350, money: 70.0 }
+
+  # ── KILL HARD ───────────────────────────────────────────────────────────────
+  - id: kill_wither_skeleton_10
+    type: KILL
+    target: WITHER_SKELETON
+    amount: 10
+    difficulty: HARD
+    rewards:
+      exp: 600
+      money: 150.0
+      items:
+        - material: WITHER_SKELETON_SKULL
+          amount: 1
+
+  - id: kill_guardian_15
+    type: KILL
+    target: GUARDIAN
+    amount: 15
+    difficulty: HARD
+    rewards: { exp: 500, money: 120.0 }
+
+  - id: kill_shulker_5
+    type: KILL
+    target: SHULKER
+    amount: 5
+    difficulty: HARD
+    rewards:
+      exp: 550
+      money: 130.0
+      items:
+        - material: SHULKER_SHELL
+          amount: 2
+
+  # ── MINE EASY ───────────────────────────────────────────────────────────────
+  - id: mine_stone_64
+    type: MINE
+    target: STONE
+    amount: 64
+    difficulty: EASY
+    rewards: { exp: 80, money: 10.0 }
+
+  - id: mine_stone_128
+    type: MINE
+    target: STONE
+    amount: 128
+    difficulty: EASY
+    rewards: { exp: 150, money: 20.0 }
+
+  - id: mine_coal_ore_32
+    type: MINE
+    target: COAL_ORE
+    amount: 32
+    difficulty: EASY
+    rewards: { exp: 120, money: 15.0 }
+
+  - id: mine_deepslate_64
+    type: MINE
+    target: DEEPSLATE
+    amount: 64
+    difficulty: EASY
+    rewards: { exp: 100, money: 12.0 }
+
+  - id: mine_gravel_64
+    type: MINE
+    target: GRAVEL
+    amount: 64
+    difficulty: EASY
+    rewards: { exp: 90, money: 10.0 }
+
+  - id: mine_sand_64
+    type: MINE
+    target: SAND
+    amount: 64
+    difficulty: EASY
+    rewards: { exp: 85, money: 10.0 }
+
+  # ── MINE MEDIUM ─────────────────────────────────────────────────────────────
+  - id: mine_iron_ore_32
+    type: MINE
+    target: IRON_ORE
+    amount: 32
+    difficulty: MEDIUM
+    rewards:
+      exp: 400
+      money: 80.0
+      items:
+        - material: IRON_INGOT
+          amount: 8
+
+  - id: mine_deepslate_iron_ore_20
+    type: MINE
+    target: DEEPSLATE_IRON_ORE
+    amount: 20
+    difficulty: MEDIUM
+    rewards:
+      exp: 380
+      money: 75.0
+      items:
+        - material: IRON_INGOT
+          amount: 5
+
+  - id: mine_gold_ore_16
+    type: MINE
+    target: GOLD_ORE
+    amount: 16
+    difficulty: MEDIUM
+    rewards:
+      exp: 450
+      money: 90.0
+      items:
+        - material: GOLD_INGOT
+          amount: 4
+
+  - id: mine_copper_ore_48
+    type: MINE
+    target: COPPER_ORE
+    amount: 48
+    difficulty: MEDIUM
+    rewards: { exp: 320, money: 60.0 }
+
+  - id: mine_lapis_ore_10
+    type: MINE
+    target: LAPIS_ORE
+    amount: 10
+    difficulty: MEDIUM
+    rewards:
+      exp: 360
+      money: 70.0
+      items:
+        - material: LAPIS_LAZULI
+          amount: 16
+
+  - id: mine_nether_quartz_ore_32
+    type: MINE
+    target: NETHER_QUARTZ_ORE
+    amount: 32
+    difficulty: MEDIUM
+    rewards:
+      exp: 380
+      money: 75.0
+      items:
+        - material: QUARTZ
+          amount: 32
+
+  # ── MINE HARD ───────────────────────────────────────────────────────────────
+  - id: mine_diamond_ore_5
+    type: MINE
+    target: DIAMOND_ORE
+    amount: 5
+    difficulty: HARD
+    rewards:
+      exp: 800
+      money: 200.0
+      items:
+        - material: DIAMOND
+          amount: 2
+
+  - id: mine_deepslate_diamond_ore_5
+    type: MINE
+    target: DEEPSLATE_DIAMOND_ORE
+    amount: 5
+    difficulty: HARD
+    rewards:
+      exp: 900
+      money: 220.0
+      items:
+        - material: DIAMOND
+          amount: 2
+
+  - id: mine_ancient_debris_1
+    type: MINE
+    target: ANCIENT_DEBRIS
+    amount: 1
+    difficulty: HARD
+    rewards:
+      exp: 1200
+      money: 400.0
+      items:
+        - material: NETHERITE_SCRAP
+          amount: 1
+
+  # ── PLACE EASY ──────────────────────────────────────────────────────────────
+  - id: place_oak_log_32
+    type: PLACE
+    target: OAK_LOG
+    amount: 32
+    difficulty: EASY
+    rewards: { exp: 80, money: 10.0 }
+
+  - id: place_oak_log_64
+    type: PLACE
+    target: OAK_LOG
+    amount: 64
+    difficulty: EASY
+    rewards: { exp: 150, money: 20.0 }
+
+  - id: place_cobblestone_64
+    type: PLACE
+    target: COBBLESTONE
+    amount: 64
+    difficulty: EASY
+    rewards: { exp: 100, money: 12.0 }
+
+  - id: place_dirt_64
+    type: PLACE
+    target: DIRT
+    amount: 64
+    difficulty: EASY
+    rewards: { exp: 80, money: 10.0 }
+
+  - id: place_torch_32
+    type: PLACE
+    target: TORCH
+    amount: 32
+    difficulty: EASY
+    rewards: { exp: 75, money: 10.0 }
+
+  # ── PLACE MEDIUM ────────────────────────────────────────────────────────────
+  - id: place_stone_bricks_64
+    type: PLACE
+    target: STONE_BRICKS
+    amount: 64
+    difficulty: MEDIUM
+    rewards: { exp: 280, money: 55.0 }
+
+  - id: place_oak_planks_128
+    type: PLACE
+    target: OAK_PLANKS
+    amount: 128
+    difficulty: MEDIUM
+    rewards: { exp: 250, money: 50.0 }
+
+  - id: place_glass_32
+    type: PLACE
+    target: GLASS
+    amount: 32
+    difficulty: MEDIUM
+    rewards: { exp: 240, money: 48.0 }
+
+  - id: place_birch_log_64
+    type: PLACE
+    target: BIRCH_LOG
+    amount: 64
+    difficulty: MEDIUM
+    rewards: { exp: 260, money: 52.0 }
+
+  # ── CRAFT EASY ──────────────────────────────────────────────────────────────
+  - id: craft_bread_16
+    type: CRAFT
+    target: BREAD
+    amount: 16
+    difficulty: EASY
+    rewards: { exp: 100, money: 15.0 }
+
+  - id: craft_torch_32
+    type: CRAFT
+    target: TORCH
+    amount: 32
+    difficulty: EASY
+    rewards: { exp: 80, money: 10.0 }
+
+  - id: craft_chest_4
+    type: CRAFT
+    target: CHEST
+    amount: 4
+    difficulty: EASY
+    rewards: { exp: 120, money: 18.0 }
+
+  - id: craft_stick_32
+    type: CRAFT
+    target: STICK
+    amount: 32
+    difficulty: EASY
+    rewards: { exp: 70, money: 8.0 }
+
+  - id: craft_wooden_pickaxe_3
+    type: CRAFT
+    target: WOODEN_PICKAXE
+    amount: 3
+    difficulty: EASY
+    rewards: { exp: 90, money: 12.0 }
+
+  # ── CRAFT MEDIUM ────────────────────────────────────────────────────────────
+  - id: craft_stone_pickaxe_3
+    type: CRAFT
+    target: STONE_PICKAXE
+    amount: 3
+    difficulty: MEDIUM
+    rewards: { exp: 250, money: 50.0 }
+
+  - id: craft_iron_pickaxe_2
+    type: CRAFT
+    target: IRON_PICKAXE
+    amount: 2
+    difficulty: MEDIUM
+    rewards:
+      exp: 350
+      money: 70.0
+      items:
+        - material: IRON_INGOT
+          amount: 3
+
+  - id: craft_iron_sword_2
+    type: CRAFT
+    target: IRON_SWORD
+    amount: 2
+    difficulty: MEDIUM
+    rewards: { exp: 320, money: 65.0 }
+
+  - id: craft_iron_chestplate_1
+    type: CRAFT
+    target: IRON_CHESTPLATE
+    amount: 1
+    difficulty: MEDIUM
+    rewards:
+      exp: 400
+      money: 85.0
+      items:
+        - material: IRON_INGOT
+          amount: 4
+
+  - id: craft_bow_2
+    type: CRAFT
+    target: BOW
+    amount: 2
+    difficulty: MEDIUM
+    rewards: { exp: 280, money: 55.0 }
+
+  - id: craft_saddle_1
+    type: CRAFT
+    target: CRAFTING_TABLE
+    amount: 8
+    difficulty: MEDIUM
+    rewards: { exp: 260, money: 50.0 }
+
+  # ── CRAFT HARD ──────────────────────────────────────────────────────────────
+  - id: craft_diamond_pickaxe_1
+    type: CRAFT
+    target: DIAMOND_PICKAXE
+    amount: 1
+    difficulty: HARD
+    rewards:
+      exp: 700
+      money: 180.0
+      items:
+        - material: DIAMOND
+          amount: 1
+
+  - id: craft_diamond_sword_1
+    type: CRAFT
+    target: DIAMOND_SWORD
+    amount: 1
+    difficulty: HARD
+    rewards:
+      exp: 650
+      money: 160.0
+      items:
+        - material: DIAMOND
+          amount: 1
+
+  - id: craft_golden_apple_2
+    type: CRAFT
+    target: GOLDEN_APPLE
+    amount: 2
+    difficulty: HARD
+    rewards:
+      exp: 800
+      money: 200.0
+      items:
+        - material: GOLD_INGOT
+          amount: 8
+
+  # ── WALK ────────────────────────────────────────────────────────────────────
+  - id: walk_500_blocks
+    type: WALK
+    target: ANY
+    amount: 500
+    difficulty: EASY
+    rewards: { exp: 120, money: 15.0 }
+
+  - id: walk_1000_blocks
+    type: WALK
+    target: ANY
+    amount: 1000
+    difficulty: EASY
+    rewards: { exp: 200, money: 25.0 }
+
+  - id: walk_2000_blocks
+    type: WALK
+    target: ANY
+    amount: 2000
+    difficulty: MEDIUM
+    rewards: { exp: 350, money: 60.0 }
+
+  - id: walk_5000_blocks
+    type: WALK
+    target: ANY
+    amount: 5000
+    difficulty: HARD
+    rewards:
+      exp: 800
+      money: 150.0
+      items:
+        - material: LEATHER_BOOTS
+          amount: 1
+
+weekly:
+  - id: weekly_kill_creeper_100
+    type: KILL
+    target: CREEPER
+    amount: 100
+    difficulty: MEDIUM
+    rewards:
+      exp: 1000
+      money: 200.0
+      items:
+        - material: GUNPOWDER
+          amount: 16
+
+  - id: weekly_kill_wither_skeleton_30
+    type: KILL
+    target: WITHER_SKELETON
+    amount: 30
+    difficulty: HARD
+    rewards:
+      exp: 2000
+      money: 500.0
+      items:
+        - material: COAL
+          amount: 64
+
+  - id: weekly_mine_diamond_ore_10
+    type: MINE
+    target: DEEPSLATE_DIAMOND_ORE
+    amount: 10
+    difficulty: HARD
+    rewards:
+      exp: 2000
+      money: 500.0
+      items:
+        - material: DIAMOND
+          amount: 3
+
+  - id: weekly_mine_iron_192
+    type: MINE
+    target: IRON_ORE
+    amount: 192
+    difficulty: MEDIUM
+    rewards:
+      exp: 1200
+      money: 300.0
+      items:
+        - material: IRON_INGOT
+          amount: 32
+
+  - id: weekly_mine_ancient_debris_3
+    type: MINE
+    target: ANCIENT_DEBRIS
+    amount: 3
+    difficulty: HARD
+    rewards:
+      exp: 3000
+      money: 1000.0
+      items:
+        - material: NETHERITE_SCRAP
+          amount: 3
+
+  - id: weekly_place_1000
+    type: PLACE
+    target: ANY
+    amount: 1000
+    difficulty: MEDIUM
+    rewards: { exp: 1500, money: 250.0 }
+
+  - id: weekly_craft_iron_tools_5
+    type: CRAFT
+    target: IRON_PICKAXE
+    amount: 5
+    difficulty: MEDIUM
+    rewards: { exp: 800, money: 150.0 }
+
+  - id: weekly_craft_diamond_gear_3
+    type: CRAFT
+    target: DIAMOND_PICKAXE
+    amount: 3
+    difficulty: HARD
+    rewards:
+      exp: 2500
+      money: 700.0
+      items:
+        - material: DIAMOND
+          amount: 2
+
+  - id: weekly_walk_10000
+    type: WALK
+    target: ANY
+    amount: 10000
+    difficulty: MEDIUM
+    rewards:
+      exp: 1200
+      money: 200.0
+      items:
+        - material: LEATHER_LEGGINGS
+          amount: 1
+
+  - id: weekly_kill_guardian_50
+    type: KILL
+    target: GUARDIAN
+    amount: 50
+    difficulty: HARD
+    rewards:
+      exp: 2500
+      money: 600.0
+      items:
+        - material: PRISMARINE_CRYSTALS
+          amount: 32
+
+  - id: weekly_kill_blaze_50
+    type: KILL
+    target: BLAZE
+    amount: 50
+    difficulty: HARD
+    rewards:
+      exp: 2000
+      money: 500.0
+      items:
+        - material: BLAZE_ROD
+          amount: 16
+
+  - id: weekly_mine_nether_quartz_200
+    type: MINE
+    target: NETHER_QUARTZ_ORE
+    amount: 200
+    difficulty: MEDIUM
+    rewards:
+      exp: 1500
+      money: 350.0
+      items:
+        - material: QUARTZ
+          amount: 64
+
+  - id: weekly_craft_chestplates_3
+    type: CRAFT
+    target: IRON_CHESTPLATE
+    amount: 3
+    difficulty: HARD
+    rewards:
+      exp: 1800
+      money: 450.0
+      items:
+        - material: IRON_INGOT
+          amount: 12
+
+  - id: weekly_kill_enderman_40
+    type: KILL
+    target: ENDERMAN
+    amount: 40
+    difficulty: HARD
+    rewards:
+      exp: 2200
+      money: 550.0
+      items:
+        - material: ENDER_PEARL
+          amount: 16
+
+  - id: weekly_walk_20000
+    type: WALK
+    target: ANY
+    amount: 20000
+    difficulty: HARD
+    rewards:
+      exp: 2000
+      money: 400.0
+      items:
+        - material: DIAMOND_BOOTS
+          amount: 1
+
+# ─── STREAK MILESTONES ────────────────────────────────────────────────────────
+streak-milestones:
+  - days: 3
+    rewards:
+      exp: 500
+      money: 100.0
+      items:
+        - material: GOLD_INGOT
+          amount: 5
+    message: "streak.milestone-3"
+
+  - days: 7
+    rewards:
+      exp: 1000
+      money: 300.0
+      items:
+        - material: DIAMOND
+          amount: 3
+    message: "streak.milestone-7"
+    repeat-every: 7
+
+  - days: 14
+    rewards:
+      exp: 2000
+      money: 700.0
+      items:
+        - material: NETHERITE_INGOT
+          amount: 1
+    message: "streak.milestone-14"
+
+  - days: 30
+    rewards:
+      exp: 5000
+      money: 2000.0
+      commands:
+        - "give {player} minecraft:totem_of_undying 1"
+    message: "streak.milestone-30"

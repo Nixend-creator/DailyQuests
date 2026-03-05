@@ -1,0 +1,53 @@
+# DailyQuests — config.yml
+# При невалидных значениях плагин НЕ запустится и выведет список ошибок.
+config-version: 1
+
+# Язык по умолчанию (en / ru). Переопределяется per-player из БД.
+language: ru
+
+# ─── КВЕСТЫ ───────────────────────────────────────────────────────────────────
+quests:
+  # Сколько ежедневных квестов выдавать каждому игроку
+  daily-count: 3
+  # Сколько еженедельных квестов выдавать каждому игроку
+  weekly-count: 2
+  # Учитывать только добытые "натуральные" блоки (не player-placed)?
+  # true — честнее, но требует PDC-маркировки блоков при установке
+  natural-blocks-only: false
+
+# ─── STREAK ───────────────────────────────────────────────────────────────────
+streak:
+  # Grace period: сколько раз за всё время можно пропустить день без сброса streak.
+  # 0 = отключить grace period (хардкорный режим)
+  grace-period: 1
+  # Уведомлять игрока о риске потери streak (за N минут до полуночи)
+  # 0 = отключить уведомление
+  warning-minutes-before-midnight: 30
+
+# ─── DATABASE ─────────────────────────────────────────────────────────────────
+database:
+  # mysql или sqlite
+  type: sqlite
+
+  # MySQL настройки (игнорируются при type: sqlite)
+  host: localhost
+  port: 3306
+  name: dailyquests
+  username: root
+  password: ""
+  pool-size: 10
+  connection-timeout: 30000
+  idle-timeout: 600000
+  max-lifetime: 1800000
+  leak-detection-threshold: 60000
+
+# ─── REWARDS ──────────────────────────────────────────────────────────────────
+rewards:
+  # Выдавать деньги через Vault? Работает только если Vault установлен.
+  use-vault: true
+
+# ─── DEBUG ────────────────────────────────────────────────────────────────────
+debug:
+  enabled: false
+  # BASIC — ключевые события | VERBOSE — все события | TRACE — каждый инкремент
+  level: BASIC

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FindBugsFilter>
+
+    <!-- ── False positives on Java records ────────────────────────────────── -->
+    <Match><Bug pattern="EQ_UNUSUAL"/></Match>
+
+    <!-- ── EI/EI2: mutable object exposure ───────────────────────────────────
+         In a Paper plugin, Plugin/Player/Logger/Cache objects are framework-
+         managed singletons — copying them makes no sense and defensive copies
+         would break the API contract. Suppress globally for this project.    -->
+    <Match><Bug pattern="EI_EXPOSE_REP"/></Match>
+    <Match><Bug pattern="EI_EXPOSE_REP2"/></Match>
+
+    <!-- ── Dm: non-localized toUpperCase/toLowerCase ─────────────────────────
+         All strings are internal enum/config names (ASCII-only identifiers).
+         Using Locale.ROOT below in code; this filter covers residual warnings. -->
+    <Match><Bug pattern="DM_CONVERT_CASE"/></Match>
+
+    <!-- ── CT: constructor throws ────────────────────────────────────────────
+         AbstractGui is package-private; not accessible to untrusted code.
+         Finalizer attack is not a realistic threat here.                      -->
+    <Match>
+        <Class name="dev.n1xend.dailyquests.gui.AbstractGui"/>
+        <Bug pattern="CT_CONSTRUCTOR_THROW"/>
+    </Match>
+
+    <!-- ── HE: hashCode not overridden ──────────────────────────────────────
+         PlaceholderExpansion never goes into HashMap — safe to ignore.        -->
+    <Match>
+        <Class name="dev.n1xend.dailyquests.papi.DailyQuestsExpansion"/>
+        <Bug pattern="HE_INHERITS_EQUALS_USE_HASHCODE"/>
+    </Match>
+
+    <!-- ── RV: ItemStack.setItemMeta() return value ───────────────────────────
+         ItemStack.setItemMeta() always returns true in Paper 1.21. SpotBugs
+         flags it because the method signature says boolean, but in practice
+         there is no meaningful false return to handle.                        -->
+    <Match>
+        <Class name="dev.n1xend.dailyquests.gui.ItemBuilder"/>
+        <Bug pattern="RV_RETURN_VALUE_IGNORED_NO_SIDE_EFFECT"/>
+    </Match>
+
+    <!-- ── Test classes ──────────────────────────────────────────────────────  -->
+    <Match>
+        <Class name="~dev\.n1xend\.dailyquests\..*Test"/>
+        <Bug pattern="DLS_DEAD_LOCAL_STORE"/>
+    </Match>
+    <Match>
+        <Class name="~dev\.n1xend\.dailyquests\..*Test"/>
+        <Bug pattern="REC_CATCH_EXCEPTION"/>
+    </Match>
+
+
+    <!-- ── CraftListener.calcShift ───────────────────────────────────────────
+         getInventory() is @NotNull; getMatrix() returns ItemStack[] where
+         elements may be null — we already guard with `item != null` in loop.
+         SpotBugs cannot trace the null-safety through the array iteration.   -->
+    <Match>
+        <Class name="dev.n1xend.dailyquests.listener.CraftListener"/>
+        <Method name="calcShift"/>
+        <Bug pattern="NP_NULL_ON_SOME_PATH_FROM_RETURN_VALUE"/>
+    </Match>
+
+
+    <!-- ── DatabaseManager.migrateSqlite ─────────────────────────────────────
+         SQL string comes from a bundled read-only classpath resource
+         (db/migration/sqlite/V1__init.sql). No user input involved.
+         SQL_NONCONSTANT_STRING is a false positive here.                     -->
+    <Match>
+        <Class name="dev.n1xend.dailyquests.database.DatabaseManager"/>
+        <Method name="migrateSqlite"/>
+        <Bug pattern="SQL_NONCONSTANT_STRING_PASSED_TO_EXECUTE"/>
+    </Match>
+
+</FindBugsFilter>

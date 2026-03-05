@@ -1,0 +1,73 @@
+# DailyQuests — lang/en.yml  (v1.1.0)
+
+general:
+  prefix: "<gold>[DailyQuests]</gold> "
+  no-permission: "<red>You don't have permission to do that.</red>"
+  player-only: "<red>This command is for players only.</red>"
+  player-not-found: "<red>Player <white>{player}</white> not found.</red>"
+  reload-success: "<green>Configuration reloaded successfully.</green>"
+  reload-failed: "<red>Reload failed: {error}</red>"
+
+quest:
+  daily-reset: "<gold>✦ Daily quests have been refreshed!</gold> <gray>Use <white>/dq</white> to view them.</gray>"
+  weekly-reset: "<aqua>✦ Weekly quests have been refreshed!</aqua> <gray>Use <white>/dq</white> to view them.</gray>"
+  reset-warning: "<yellow>⚠ Reset in <white>{minutes} min</white>! Complete your quests in time.</yellow>"
+
+  progress: "<gray>Quest progress: <white>{quest}</white> → <aqua>{progress}</aqua></gray>"
+  completed: "<green>✔ Quest completed: <white>{quest}</white>! Right-click in /dq to claim reward.</green>"
+  claimed: "<gold>✦ Reward claimed for <white>{quest}</white>!</gold>"
+  already-claimed: "<red>You already claimed the reward for this quest.</red>"
+  not-completed: "<red>This quest is not yet completed.</red>"
+  not-found: "<red>Quest not found.</red>"
+  abandoned: "<yellow>⚠ Quest <white>{quest}</white> abandoned. Progress reset.</yellow>"
+  accepted: "<green>✔ Quest <white>{quest}</white> accepted! Good luck!</green>"
+
+  gui-title: "<dark_gray>Daily Quests</dark_gray>"
+
+  status-active: "<yellow>In progress...</yellow>"
+  status-completed: "<green><bold>DONE — Right-click to claim!</bold></green>"
+  status-claimed: "<gray>Reward collected</gray>"
+  status-expired: "<dark_gray>Expired</dark_gray>"
+
+  difficulty-easy: "Easy"
+  difficulty-medium: "Medium"
+  difficulty-hard: "Hard"
+
+  period-daily: "daily"
+  period-weekly: "weekly"
+
+  type-kill: "☠ Kill {amount}x {target}"
+  type-mine: "⛏ Mine {amount}x {target}"
+  type-place: "🏗 Place {amount}x {target}"
+  type-craft: "⚒ Craft {amount}x {target}"
+  type-walk: "🚶 Walk {amount} blocks"
+
+  hint-left-click: "<gray>Left-click: <white>accept / view progress</white>"
+  hint-right-click: "<gray>Right-click: <white>claim reward / cancel quest</white>"
+
+  admin-reset: "<green>Quest data for <white>{player}</white> has been reset.</green>"
+  admin-given: "<green>Quest <white>{quest}</white> assigned to <white>{player}</white>.</green>"
+
+streak:
+  current: "<gold>⚡ Current streak: <white>{streak} days</white></gold>"
+  longest: "<gray>Longest streak: <white>{longest} days</white></gray>"
+  next-milestone: "<gray>Next milestone: <aqua>{days} days</aqua> (<white>{remaining} more days</white>)</gray>"
+  no-milestone: "<gray>You've reached all milestones! Keep going for weekly bonuses.</gray>"
+
+  milestone-3: "<gold>⭐ 3-day streak! Here's your reward!</gold>"
+  milestone-7: "<gold>🌟 7-day streak! A full week of dedication!</gold>"
+  milestone-14: "<aqua>💎 14-day streak! Two weeks strong!</aqua>"
+  milestone-30: "<light_purple>👑 30-day streak! A month of loyalty!</light_purple>"
+
+  warning: "<yellow>⚠ Don't forget your daily quests! Your <white>{streak}-day</white> streak resets at midnight!</yellow>"
+  grace-used: "<yellow>⚠ Grace period used. Your streak was saved, but this was the last skip.</yellow>"
+  broken: "<red>💔 Your {streak}-day streak has been reset. Start again today!</red>"
+
+command:
+  cooldown: "<red>Please wait <white>{seconds}s</white> before using this command again.</red>"
+  usage-dq: "<gray>Usage: <white>/dq [claim|streak|reload|reset|debug]</white></gray>"
+
+error:
+  database: "<red>A database error occurred. Please contact an administrator.</red>"
+  config: "<red>A configuration error occurred. Please contact an administrator.</red>"
+  internal: "<red>An internal error occurred. Please try again later.</red>"

@@ -1,0 +1,17 @@
+version: 2
+updates:
+  # Gradle зависимости — ОБЯЗАТЕЛЬНО по стандарту v8.0
+  - package-ecosystem: gradle
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 10
+
+  # GitHub Actions версии
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5

@@ -1,0 +1,73 @@
+# DailyQuests — lang/ru.yml  (v1.1.0)
+
+general:
+  prefix: "<gold>[DailyQuests]</gold> "
+  no-permission: "<red>У вас нет прав для этого действия.</red>"
+  player-only: "<red>Эта команда доступна только игрокам.</red>"
+  player-not-found: "<red>Игрок <white>{player}</white> не найден.</red>"
+  reload-success: "<green>Конфигурация успешно перезагружена.</green>"
+  reload-failed: "<red>Ошибка перезагрузки: {error}</red>"
+
+quest:
+  daily-reset: "<gold>✦ Ежедневные квесты обновлены!</gold> <gray>Используйте <white>/dq</white> для просмотра.</gray>"
+  weekly-reset: "<aqua>✦ Еженедельные квесты обновлены!</aqua> <gray>Используйте <white>/dq</white> для просмотра.</gray>"
+  reset-warning: "<yellow>⚠ Сброс через <white>{minutes} мин</white>! Успейте выполнить квесты.</yellow>"
+
+  progress: "<gray>Прогресс квеста: <white>{quest}</white> → <aqua>{progress}</aqua></gray>"
+  completed: "<green>✔ Квест выполнен: <white>{quest}</white>! Нажмите ПКМ в /dq для получения награды.</green>"
+  claimed: "<gold>✦ Награда получена за <white>{quest}</white>!</gold>"
+  already-claimed: "<red>Вы уже получили награду за этот квест.</red>"
+  not-completed: "<red>Этот квест ещё не выполнен.</red>"
+  not-found: "<red>Квест не найден.</red>"
+  abandoned: "<yellow>⚠ Квест <white>{quest}</white> отменён. Прогресс сброшен.</yellow>"
+  accepted: "<green>✔ Квест <white>{quest}</white> принят! Удачи!</green>"
+
+  gui-title: "<dark_gray>Ежедневные квесты</dark_gray>"
+
+  status-active: "<yellow>В процессе...</yellow>"
+  status-completed: "<green><bold>ВЫПОЛНЕН — ПКМ для награды!</bold></green>"
+  status-claimed: "<gray>Награда получена</gray>"
+  status-expired: "<dark_gray>Истёк</dark_gray>"
+
+  difficulty-easy: "Лёгкий"
+  difficulty-medium: "Средний"
+  difficulty-hard: "Сложный"
+
+  period-daily: "ежедневный"
+  period-weekly: "еженедельный"
+
+  type-kill: "☠ Убить {amount}x {target}"
+  type-mine: "⛏ Добыть {amount}x {target}"
+  type-place: "🏗 Поставить {amount}x {target}"
+  type-craft: "⚒ Скрафтить {amount}x {target}"
+  type-walk: "🚶 Пройти {amount} блоков"
+
+  hint-left-click: "<gray>ЛКМ: <white>принять/прогресс</white>"
+  hint-right-click: "<gray>ПКМ: <white>получить награду / отменить</white>"
+
+  admin-reset: "<green>Данные квестов игрока <white>{player}</white> сброшены.</green>"
+  admin-given: "<green>Квест <white>{quest}</white> назначен игроку <white>{player}</white>.</green>"
+
+streak:
+  current: "<gold>⚡ Текущая серия: <white>{streak} дней</white></gold>"
+  longest: "<gray>Рекорд серии: <white>{longest} дней</white></gray>"
+  next-milestone: "<gray>Следующий рубеж: <aqua>{days} дней</aqua> (<white>ещё {remaining} дней</white>)</gray>"
+  no-milestone: "<gray>Вы достигли всех рубежей! Продолжайте для еженедельных бонусов.</gray>"
+
+  milestone-3: "<gold>⭐ Серия 3 дня! Держите награду!</gold>"
+  milestone-7: "<gold>🌟 Серия 7 дней! Целая неделя — отличная преданность!</gold>"
+  milestone-14: "<aqua>💎 Серия 14 дней! Вы настоящий постоянный игрок!</aqua>"
+  milestone-30: "<light_purple>👑 Серия 30 дней! Месяц преданности!</light_purple>"
+
+  warning: "<yellow>⚠ Не забудьте ежедневные квесты! Серия <white>{streak} дней</white> сбросится в полночь!</yellow>"
+  grace-used: "<yellow>⚠ Использован grace period. Серия сохранена, но это был последний пропуск.</yellow>"
+  broken: "<red>💔 Серия {streak} дней сброшена. Начните заново сегодня!</red>"
+
+command:
+  cooldown: "<red>Подождите <white>{seconds}с</white> перед повторным использованием команды.</red>"
+  usage-dq: "<gray>Использование: <white>/dq [claim|streak|reload|reset|debug]</white></gray>"
+
+error:
+  database: "<red>Произошла ошибка базы данных. Обратитесь к администратору.</red>"
+  config: "<red>Ошибка конфигурации. Обратитесь к администратору.</red>"
+  internal: "<red>Произошла внутренняя ошибка. Попробуйте позже.</red>"

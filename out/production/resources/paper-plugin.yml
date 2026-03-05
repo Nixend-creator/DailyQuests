@@ -1,0 +1,31 @@
+name: DailyQuests
+version: 1.1.0
+main: dev.n1xend.dailyquests.DailyQuestsPlugin
+description: Daily & Weekly quests with Streak system
+api-version: 1.21
+authors:
+  - n1xend
+
+# All integrations are soft-depend — plugin works without any of them
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+    Vault:
+      load: BEFORE
+      required: false
+    LuckPerms:
+      load: BEFORE
+      required: false
+
+permissions:
+  dq.use:
+    description: "Main player commands (/dq, /dq claim, /dq streak)"
+    default: true
+
+  dq.admin:
+    description: "Admin commands (/dq reload, /dq reset)"
+    default: op
+    children:
+      dq.use: true

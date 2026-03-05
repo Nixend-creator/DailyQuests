@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  # MySQL для интеграционных тестов (Testcontainers — альтернатива)
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: test
+      MYSQL_DATABASE: dailyquests_test
+    ports:
+      - "3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      retries: 10
+
+  # Paper smoke-test — плагин должен загружаться без Exception
+  paper-smoke:
+    image: marctv/minecraft-papermc-server:1.21.4
+    environment:
+      MEMORYSIZE: "1G"
+      EULA: "TRUE"
+    volumes:
+      - ./build/libs:/data/plugins:ro
+    healthcheck:
+      test: ["CMD-SHELL", "grep -q 'Done' /data/logs/latest.log && ! grep -q 'Exception' /data/logs/latest.log"]
+      interval: 10s
+      retries: 30
+      start_period: 60s
+    depends_on:
+      mysql:
+        condition: service_healthy
