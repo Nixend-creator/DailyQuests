@@ -100,8 +100,8 @@ dependencies {
     // com.github.seeseemelk to org.mockbukkit.mockbukkit in v4
     testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v1.21:4.106.1")
     // TestContainers — integration tests against real MySQL
-    testImplementation("org.testcontainers:mysql:1.20.4")
-    testImplementation("org.testcontainers:junit-jupiter:1.20.4")
+    testImplementation("org.testcontainers:mysql:1.21.4")
+    testImplementation("org.testcontainers:junit-jupiter:1.21.4")
 }
 
 // ── Resources — substitute \${version} in paper-plugin.yml ───────────────────
