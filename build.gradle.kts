@@ -61,8 +61,8 @@ dependencies {
     implementation("com.zaxxer:HikariCP:7.0.2")
     // Flyway — schema migration engine; core + MySQL dialect
     // Note: flyway-mysql artifact bundles the MySQL-specific SQL support
-    implementation("org.flywaydb:flyway-core:11.8.2")
-    implementation("org.flywaydb:flyway-mysql:11.8.2")
+    implementation("org.flywaydb:flyway-core:12.0.3")
+    implementation("org.flywaydb:flyway-mysql:12.0.3")
     // SQLite — embedded database, zero external dependencies
     implementation("org.xerial:sqlite-jdbc:3.49.1.0")
 
