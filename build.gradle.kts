@@ -74,8 +74,8 @@ dependencies {
     // cloud-bukkit is a transitive dep of cloud-paper, but declared explicitly
     // so PlayerParser and other Bukkit-specific parsers are always on classpath
     implementation("org.incendo:cloud-core:2.0.0")
-    implementation("org.incendo:cloud-bukkit:2.0.0-beta.10")
-    implementation("org.incendo:cloud-paper:2.0.0-beta.10")
+    implementation("org.incendo:cloud-bukkit:2.0.0-SNAPSHOT")
+    implementation("org.incendo:cloud-paper:2.0.0-SNAPSHOT")
     implementation("org.incendo:cloud-annotations:2.0.0-beta.5")
 
     // ── Soft-dependencies (compileOnly — NOT bundled in shadowJar) ────────────
