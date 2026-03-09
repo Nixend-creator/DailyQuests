@@ -64,7 +64,7 @@ dependencies {
     implementation("org.flywaydb:flyway-core:11.8.2")
     implementation("org.flywaydb:flyway-mysql:11.8.2")
     // SQLite — embedded database, zero external dependencies
-    implementation("org.xerial:sqlite-jdbc:3.49.1.0")
+    implementation("org.xerial:sqlite-jdbc:3.51.2.0")
 
     // ── Cache ─────────────────────────────────────────────────────────────────
     // Caffeine — high-throughput in-memory cache (W-TinyLFU eviction)
